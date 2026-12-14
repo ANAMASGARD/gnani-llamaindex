@@ -60,3 +60,13 @@ jobs:
           uv pip install --python .wheel-test/bin/python pytest pytest-asyncio respx dist/*.whl
           uv pip check --python .wheel-test/bin/python
           .wheel-test/bin/python -m pytest
+
+      - name: Save tested distributions for manual release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && matrix.python-version == '3.12'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist-${{ github.sha }}
+          path: |
+            dist/*.whl
+            dist/*.tar.gz
+          if-no-files-found: error
