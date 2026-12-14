@@ -1,3 +1,5 @@
+![Gnani.ai × LlamaIndex](https://raw.githubusercontent.com/ANAMASGARD/gnani-llamaindex/main/docs/assets/gnani-llamaindex.png)
+
 # Gnani Evon for LlamaIndex
 
 Use Evon v3.5 through LlamaIndex’s OpenAILike interface. From the repository root, run `uv sync --all-packages` and set `GNANI_API_KEY` in your shell. Run the examples with the workspace Python interpreter.

@@ -1,8 +1,10 @@
+![Gnani.ai × LlamaIndex](docs/assets/gnani-llamaindex.png)
+
 # Gnani AI x LlamaIndex
 
 Community-maintained Python integrations for Gnani AI and LlamaIndex.
 
-The [Evon integration](packages/llama-index-llms-gnani) supports synchronous and asynchronous chat, streaming and tool calls. The reader and voice agent packages are scaffolds. See the [API compatibility notes](docs/compatibility.md) for speech interfaces.
+The [Evon integration](packages/llama-index-llms-gnani) supports synchronous and asynchronous chat, streaming and tool calls. The [Prisma reader](packages/llama-index-readers-gnani) turns short clips and batch recordings into documents. The voice agent package is a scaffold. See the [API compatibility notes](docs/compatibility.md) for speech interfaces.
 
 ## Packages
 
@@ -23,7 +25,7 @@ Requires Python 3.11+ and uv.
 
 - [x] Phase 1: Project initialization
 - [x] Phase 2: Evon LLM integration
-- [ ] Phase 3: Prisma REST and Batch transcription
+- [x] Phase 3: Prisma REST and Batch transcription
 - [ ] Phase 4: Prisma realtime WebSocket STT
 - [ ] Phase 5: Timbre REST, SSE and WebSocket TTS
 - [ ] Phase 6: Complete LlamaIndex voice agent

@@ -1016,6 +1016,19 @@ dev = [
 ]
 
 [[package]]
+name = "gnani-vachana"
+version = "0.12.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "requests" },
+    { name = "websockets" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/be/7a/0286df9f93880a046cd44ebd3e133f6830883d658283437cbe5a402994b8/gnani_vachana-0.12.0.tar.gz", hash = "sha256:5e283dd2ef997b60126e9da9cabd2ea5b2beb52a0b74b09c7745da37c8781942", size = 63315, upload-time = "2026-12-02T08:15:06.302Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/90/e3/4a9e0adbe3ca429791c1c1330d7550d8690091ef76f6d26aff1eb45b2929/gnani_vachana-0.12.0-py3-none-any.whl", hash = "sha256:004ad269af317dbb1752d9645fe5a6fafd204a9aaafa8d733c99f1ef4852f4a7", size = 58874, upload-time = "2026-12-02T08:15:04.847Z" },
+]
+
+[[package]]
 name = "greenlet"
 version = "3.5.6"
 source = { registry = "https://pypi.org/simple" }
@@ -1677,18 +1690,14 @@ name = "llama-index-readers-gnani"
 version = "0.1.0"
 source = { editable = "packages/llama-index-readers-gnani" }
 dependencies = [
-    { name = "httpx" },
+    { name = "gnani-vachana" },
     { name = "llama-index-core" },
-    { name = "pydantic" },
-    { name = "tenacity" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "httpx", specifier = ">=0.27,<1" },
+    { name = "gnani-vachana", specifier = ">=0.12,<0.13" },
     { name = "llama-index-core", specifier = ">=0.14.3,<0.15" },
-    { name = "pydantic", specifier = ">=2.8,<3" },
-    { name = "tenacity", specifier = ">=8.2,<10" },
 ]
 
 [[package]]

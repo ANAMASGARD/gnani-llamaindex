@@ -1,3 +1,5 @@
+![Gnani.ai × LlamaIndex](https://raw.githubusercontent.com/ANAMASGARD/gnani-llamaindex/main/docs/assets/gnani-llamaindex.png)
+
 # LlamaIndex Voice Agent Integration: Gnani AI
 
 End-to-end multilingual conversational voice agents.
