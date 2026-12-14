@@ -28,4 +28,4 @@ Choose the transport according to how the application consumes audio.
 | --- | --- |
 | [POST /api/v1/tts/inference](https://docs.gnani.ai/api/TTS/tts-inference) | Read the binary response in the requested `audio_config.container` format. |
 | [POST /api/v1/tts/sse](https://docs.gnani.ai/api/TTS/tts-sse) | Parse the JSON in each SSE data field, decode base64 `audio` chunks in order and stop at `complete`. |
-| [wss://api.vachana.ai/api/v1/tts](https://docs.gnani.ai/api/TTS/tts-websocket) | Authenticate with `X-API-Key-ID` during the handshake. Decode base64 audio until `is_final` is true, then reuse the connection for the next request. |
+| [wss://api.vachana.ai/api/v1/tts](https://docs.gnani.ai/api/TTS/tts-websocket) | Authenticate with `X-API-Key-ID` during the handshake. Decode base64 audio until `complete` or `is_final`. The adapter closes the socket after each utterance. |

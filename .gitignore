@@ -15,6 +15,7 @@ venv/
 !.env.example
 
 # Build artifacts
+/reply.wav
 build/
 dist/
 
