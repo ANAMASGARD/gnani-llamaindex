@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-voice-agents-gnani"
+version = "0.1.0"
+description = "Gnani AI realtime voice agents for LlamaIndex"
+requires-python = ">=3.11,<4.0"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ANAMASGARD" }]
+keywords = ["llamaindex", "gnani", "voice", "stt", "tts", "agents"]
+
+dependencies = [
+    "llama-index-core>=0.14.3,<0.15",
+    "llama-index-llms-gnani>=0.1.0,<0.2",
+    "llama-index-readers-gnani>=0.1.0,<0.2",
+    "httpx>=0.27,<1",
+    "websockets>=14,<17",
+    "pydantic>=2.8,<3",
+    "tenacity>=8.2,<10",
+]
+
+[project.optional-dependencies]
+audio = ["sounddevice>=0.5,<1"]
+
+[project.urls]
+Repository = "https://github.com/ANAMASGARD/gnani-llamaindex"
+Documentation = "https://docs.gnani.ai/"
+
+[tool.hatch.build.targets.wheel]
+include = ["llama_index/"]
+
+[tool.hatch.build.targets.sdist]
+include = ["llama_index/", "tests/", "README.md", "LICENSE", "pyproject.toml"]

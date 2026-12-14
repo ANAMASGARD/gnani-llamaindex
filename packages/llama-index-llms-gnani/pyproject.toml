@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-llms-gnani"
+version = "0.1.0"
+description = "Gnani AI Evon LLM integration for LlamaIndex"
+requires-python = ">=3.11,<4.0"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ANAMASGARD" }]
+keywords = ["llamaindex", "gnani", "evon", "llm", "ai"]
+
+dependencies = [
+    "llama-index-core>=0.14.3,<0.15",
+    "llama-index-llms-openai-like>=0.9.0,<0.10",
+    "pydantic>=2.8,<3",
+]
+
+[project.urls]
+Repository = "https://github.com/ANAMASGARD/gnani-llamaindex"
+Documentation = "https://docs.gnani.ai/"
+
+[tool.hatch.build.targets.wheel]
+include = ["llama_index/"]
+
+[tool.hatch.build.targets.sdist]
+include = ["llama_index/", "tests/", "README.md", "LICENSE", "pyproject.toml"]

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-readers-gnani"
+version = "0.1.0"
+description = "Gnani AI Prisma audio transcription reader for LlamaIndex"
+requires-python = ">=3.11,<4.0"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ANAMASGARD" }]
+keywords = ["llamaindex", "gnani", "prisma", "stt", "rag"]
+
+dependencies = [
+    "llama-index-core>=0.14.3,<0.15",
+    "httpx>=0.27,<1",
+    "pydantic>=2.8,<3",
+    "tenacity>=8.2,<10",
+]
+
+[project.urls]
+Repository = "https://github.com/ANAMASGARD/gnani-llamaindex"
+Documentation = "https://docs.gnani.ai/"
+
+[tool.hatch.build.targets.wheel]
+include = ["llama_index/"]
+
+[tool.hatch.build.targets.sdist]
+include = ["llama_index/", "tests/", "README.md", "LICENSE", "pyproject.toml"]

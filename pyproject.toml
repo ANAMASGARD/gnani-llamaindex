@@ -1,0 +1,49 @@
+[project]
+name = "gnani-llamaindex-workspace"
+version = "0.1.0"
+description = "Community-maintained Gnani AI integrations for LlamaIndex"
+requires-python = ">=3.11,<4.0"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+llama-index-llms-gnani = { workspace = true }
+llama-index-readers-gnani = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov",
+    "pytest-mock",
+    "respx",
+    "ruff",
+    "mypy",
+    "python-dotenv",
+    "twine",
+]
+
+[tool.ruff]
+extend-exclude = [".wheel-test"]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["packages"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "--import-mode=importlib -v"
+
+[tool.mypy]
+python_version = "3.11"
+namespace_packages = true
+explicit_package_bases = true
+ignore_missing_imports = true
